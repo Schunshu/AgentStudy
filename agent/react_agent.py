@@ -7,6 +7,7 @@ from langchain_core.messages import AIMessage
 
 class ReactAgent:
     def __init__(self):
+        # 创建一个ReactAgent实例，初始化agent
         self.agent=create_agent(
             model=chat_model,
             system_prompt=load_main_prompt(),
