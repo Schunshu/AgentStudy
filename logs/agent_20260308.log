@@ -1,0 +1,348 @@
+2026-03-08 15:42:02,967 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:42:02,968 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 你好
+2026-03-08 15:42:15,669 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:42:15,669 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我要买机器人
+2026-03-08 15:42:18,406 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 15:42:18,406 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 15:42:21,468 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_1118f2684a9c498d81604e47'
+2026-03-08 15:46:07,934 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:46:07,934 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 您好
+2026-03-08 15:46:45,957 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:46:45,957 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我要买机器人
+2026-03-08 15:46:48,963 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 15:46:48,964 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 15:46:49,513 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_ae7e355eda5d4f1089dc51b1'
+2026-03-08 15:53:02,025 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:53:02,025 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我想要买机器人
+2026-03-08 15:53:07,140 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 15:53:07,140 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 15:53:07,868 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_c8c7cc083c304a26a69175f7'
+2026-03-08 15:57:17,066 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 15:57:17,066 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我想买机器人
+2026-03-08 15:57:19,031 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 15:57:19,031 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 15:57:19,577 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_b8175d0d558d42f58e18054a'
+2026-03-08 16:00:32,244 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:00:32,245 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我想买机器人
+2026-03-08 16:00:33,834 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:00:33,835 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:00:34,365 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_813f637398724a59bc13d36b'
+2026-03-08 16:02:00,012 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:02:00,012 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我想买机器人
+2026-03-08 16:02:03,476 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:02:03,476 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:02:04,178 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_52b455b43cdf4a0db1104567'
+2026-03-08 16:06:24,864 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-08 16:06:24,865 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-08 16:06:24,865 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答五十问.pdf
+2026-03-08 16:06:24,866 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-08 16:06:24,866 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-08 16:07:07,110 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-08 16:07:07,110 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-08 16:07:07,111 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答五十问.pdf
+2026-03-08 16:07:07,111 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-08 16:07:07,111 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-08 16:09:33,663 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-08 16:09:33,663 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-08 16:09:33,664 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答五十问.pdf
+2026-03-08 16:09:33,664 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-08 16:09:33,665 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-08 16:11:40,029 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:11:40,029 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我要去买机器人
+2026-03-08 16:11:42,118 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:11:42,118 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:11:42,767 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_d0594a428b1d4b3387fadf72'
+2026-03-08 16:12:10,969 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:12:10,969 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我要买机器人
+2026-03-08 16:12:13,535 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:12:13,536 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:12:14,128 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_b5607119cd65458caac9c46c'
+2026-03-08 16:12:14,130 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:16:38,789 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:16:38,789 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我要买机器人
+2026-03-08 16:16:41,312 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:16:41,313 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:16:41,923 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_e110cb0548e142e190158c86'
+2026-03-08 16:16:41,925 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:19:00,475 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:19:00,475 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 给我生成我的使用报告
+2026-03-08 16:19:03,298 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_id 开始执行
+2026-03-08 16:19:03,298 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:19:03,299 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_id 执行成功，结果: content='user_005' name='get_user_id' tool_call_id='call_429a7b97e39e48c088c04783'
+2026-03-08 16:19:03,300 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:19:03,300 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: user_005
+2026-03-08 16:19:04,900 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_month 开始执行
+2026-03-08 16:19:04,900 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:19:04,901 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_month 执行成功，结果: content='2025-11' name='get_month' tool_call_id='call_906ef2edf57c4951852a22cf'
+2026-03-08 16:19:04,901 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有5条消息
+2026-03-08 16:19:04,902 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 2025-11
+2026-03-08 16:19:07,935 - agent - INFO - middleware.py:21 - [tool monitor] 工具 fill_context_for_report 开始执行
+2026-03-08 16:19:07,935 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:19:07,936 - agent - INFO - middleware.py:26 - [tool monitor] 工具 fill_context_for_report 执行成功，结果: content='fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件' name='fill_context_for_report' tool_call_id='call_210c76dd9ab04407a1138d2f'
+2026-03-08 16:19:07,938 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有7条消息
+2026-03-08 16:19:07,938 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件
+2026-03-08 16:19:10,439 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_record 开始执行
+2026-03-08 16:19:10,440 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'user_id': 'user_005', 'month': '2025-11'}
+2026-03-08 16:19:10,442 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_record 执行成功，结果: content='用户user_005在2025-11的使用记录为：特征=房屋：120㎡三居\\n背景：三口之家\\n地面：瓷砖, 清洁效率=覆盖率：93%\\n语音控制频率：高, 损失=耗材状态：良好, 对比=用户互动频次比上月增加20%' name='get_user_record' tool_call_id='call_610f6775b08146f084216f27'
+2026-03-08 16:19:10,443 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有9条消息
+2026-03-08 16:19:10,444 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 用户user_005在2025-11的使用记录为：特征=房屋：120㎡三居\n背景：三口之家\n地面：瓷砖, 清洁效率=覆盖率：93%\n语音控制频率：高, 损失=耗材状态：良好, 对比=用户互动频次比上月增加20%
+2026-03-08 16:19:12,642 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:19:12,643 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:19:12,644 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='广州' name='get_user_city' tool_call_id='call_cf5d81e6c1e94c9a847cbc72'
+2026-03-08 16:19:12,645 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有11条消息
+2026-03-08 16:19:12,645 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 广州
+2026-03-08 16:19:15,341 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:19:15,342 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '广州'}
+2026-03-08 16:19:15,343 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='广州的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_966dd94028ae4b72a51752e7'
+2026-03-08 16:19:15,344 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有13条消息
+2026-03-08 16:19:15,344 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 广州的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:19:19,628 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:19:19,629 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人耗材更换周期和维护建议'}
+2026-03-08 16:19:20,404 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content="[Document(id='62b80906-7507-47da-9f51-599a14094d9e', metadata={'source': 'D:\\\\AgentStudy\\\\data\\\\维修保养.txt'}, page_content='核心内容：延长设备寿命的操作手册\\n\\n耗材更换周期：\\n\\n滤网（HEPA）：3-6 个月更换，否则吸力明显衰减。\\n\\n边刷/主刷：6-12 个月更换。\\n\\n抹布：1-3 个月更换一次，避免细菌滋生。\\n\\n日常清理习惯：\\n\\n每次集尘后，检查集尘袋是否封口。\\n\\n每周清理一次基站污水箱，防止发臭。\\n\\n每月擦拭机器人底部的万向轮和传感器窗口。')]" name='get_rag_knowledge' tool_call_id='call_b31a608a09f34a2ab1f2a313'
+2026-03-08 16:19:20,405 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有15条消息
+2026-03-08 16:19:20,406 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: [Document(id='62b80906-7507-47da-9f51-599a14094d9e', metadata={'source': 'D:\\AgentStudy\\data\\维修保养.txt'}, page_content='核心内容：延长设备寿命的操作手册\n\n耗材更换周期：\n\n滤网（HEPA）：3-6 个月更换，否则吸力明显衰减。\n\n边刷/主刷：6-12 个月更换。\n\n抹布：1-3 个月更换一次，避免细菌滋生。\n\n日常清理习惯：\n\n每次集尘后，检查集尘袋是否封口。\n\n每周清理一次基站污水箱，防止发臭。\n\n每月擦拭机器人底部的万向轮和传感器窗口。')]
+2026-03-08 16:19:24,230 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:19:24,230 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '瓷砖地面清洁技巧和扫地机器人设置'}
+2026-03-08 16:19:24,746 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content="[Document(id='2ca69366-3ab4-4d9b-9231-6cc4fea08c70', metadata={'source': 'D:\\\\AgentStudy\\\\data\\\\机器人问答一百问.txt'}, page_content='80. **Q: 如何开启地毯增压？** A: 在清洁设置中勾选“地毯增压模式”。\\n81. **Q: 机器人能避开门槛石吗？** A: 可以在 APP 设置门槛高度或加装斜坡垫。\\n82. **Q: 清扫时间可以自定义吗？** A: 支持按星期、具体时间点设置定时任务。\\n83. **Q: 扫地机会偷拍吗？** A: 视频功能通常需双重验证且本地处理，有隐私认证。')]" name='get_rag_knowledge' tool_call_id='call_c35697da01dc4f7d807f4593'
+2026-03-08 16:19:24,747 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有17条消息
+2026-03-08 16:19:24,747 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: [Document(id='2ca69366-3ab4-4d9b-9231-6cc4fea08c70', metadata={'source': 'D:\\AgentStudy\\data\\机器人问答一百问.txt'}, page_content='80. **Q: 如何开启地毯增压？** A: 在清洁设置中勾选“地毯增压模式”。\n81. **Q: 机器人能避开门槛石吗？** A: 可以在 APP 设置门槛高度或加装斜坡垫。\n82. **Q: 清扫时间可以自定义吗？** A: 支持按星期、具体时间点设置定时任务。\n83. **Q: 扫地机会偷拍吗？** A: 视频功能通常需双重验证且本地处理，有隐私认证。')]
+2026-03-08 16:20:08,062 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:20:08,062 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 我想买机器人
+2026-03-08 16:20:10,132 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:20:10,133 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南'}
+2026-03-08 16:20:10,815 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content="[Document(id='2036fa08-1e71-485d-9136-4171847a6e6a', metadata={'source': 'D:\\\\AgentStudy\\\\data\\\\选购指南.txt'}, page_content='核心内容：如何选择适合自己的机器人？\\n\\n清洁需求分级：\\n\\n仅吸尘需求：选择大吸力（5000Pa以上）纯扫地机，适合地毯较多的家庭。\\n\\n扫拖需求：选择抹布旋转加压或高频震动款，适合硬质地板（瓷砖、木地板）。\\n\\n避障技术选择：\\n\\n激光雷达（LDS）：建图快，适合户型复杂家庭。\\n\\n结构光/视觉避障：精准识别地面零散杂物（数据线、袜子），减少缠绕。')]" name='get_rag_knowledge' tool_call_id='call_99d391288f70401997477fb3'
+2026-03-08 16:20:10,816 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:20:10,816 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: [Document(id='2036fa08-1e71-485d-9136-4171847a6e6a', metadata={'source': 'D:\\AgentStudy\\data\\选购指南.txt'}, page_content='核心内容：如何选择适合自己的机器人？\n\n清洁需求分级：\n\n仅吸尘需求：选择大吸力（5000Pa以上）纯扫地机，适合地毯较多的家庭。\n\n扫拖需求：选择抹布旋转加压或高频震动款，适合硬质地板（瓷砖、木地板）。\n\n避障技术选择：\n\n激光雷达（LDS）：建图快，适合户型复杂家庭。\n\n结构光/视觉避障：精准识别地面零散杂物（数据线、袜子），减少缠绕。')]
+2026-03-08 16:23:37,514 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:23:37,514 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 你好
+2026-03-08 16:23:48,200 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:23:48,200 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 你好
+2026-03-08 16:23:56,389 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:23:56,389 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 你好
+2026-03-08 16:28:11,011 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:28:11,011 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 根据我所在当地的天气，帮我选一个适合的机器人
+2026-03-08 16:28:16,665 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:28:16,666 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:28:16,667 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='上海' name='get_user_city' tool_call_id='call_f1cf9f853fe34538b8ab2ed1'
+2026-03-08 16:28:16,669 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:28:16,669 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 上海
+2026-03-08 16:28:19,076 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:28:19,077 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '上海'}
+2026-03-08 16:28:19,078 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='上海的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_cb1774cff947420eaf9fb350'
+2026-03-08 16:28:19,080 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有5条消息
+2026-03-08 16:28:19,080 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 上海的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:28:22,524 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:28:22,525 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '高湿度环境下扫地机器人和扫拖一体机的选择建议'}
+2026-03-08 16:28:23,146 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_b83e4dc72a314c2c87ccdc17'
+2026-03-08 16:28:23,147 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有7条消息
+2026-03-08 16:30:49,339 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:30:49,339 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 1
+2026-03-08 16:35:20,515 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:35:20,516 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 1
+2026-03-08 16:35:30,147 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:35:30,148 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 2
+2026-03-08 16:37:27,297 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:37:27,298 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 1
+2026-03-08 16:39:52,262 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:39:52,263 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 
+2026-03-08 16:39:56,096 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:39:56,096 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 你好
+2026-03-08 16:41:01,213 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:41:01,213 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 请你根据我的地区，给我推荐机器人
+2026-03-08 16:41:03,935 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:41:03,936 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:41:03,937 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='北京' name='get_user_city' tool_call_id='call_9ddbf99d07054f2cac50fb3a'
+2026-03-08 16:41:03,940 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:41:03,941 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 北京
+2026-03-08 16:41:08,734 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:41:08,734 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '北京'}
+2026-03-08 16:41:08,736 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_5ce3ac810694467f87cafc50'
+2026-03-08 16:41:08,738 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有5条消息
+2026-03-08 16:41:08,738 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:41:17,368 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:41:17,368 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '北京干燥气候 扫地机器人选购推荐 吸力 过滤系统'}
+2026-03-08 16:41:18,010 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_1dc33fa48f7449f5a07fbe80'
+2026-03-08 16:41:18,011 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有7条消息
+2026-03-08 16:41:45,449 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:41:45,449 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 请你根据我的地区给我推荐机器人
+2026-03-08 16:41:49,693 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:41:49,694 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:41:49,694 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='北京' name='get_user_city' tool_call_id='call_1e423085c9fa4ea29cb9dad8'
+2026-03-08 16:41:49,695 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:41:49,696 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 北京
+2026-03-08 16:41:56,192 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:41:56,193 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '北京'}
+2026-03-08 16:41:56,194 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_5d129f02eb394beb931b16f4'
+2026-03-08 16:41:56,195 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有5条消息
+2026-03-08 16:41:56,195 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:42:06,240 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:42:06,241 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '北京地区适合的扫地机器人类型 湿度60% 地面材质'}
+2026-03-08 16:42:06,866 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content="[Document(id='2036fa08-1e71-485d-9136-4171847a6e6a', metadata={'source': 'D:\\\\AgentStudy\\\\data\\\\选购指南.txt'}, page_content='核心内容：如何选择适合自己的机器人？\\n\\n清洁需求分级：\\n\\n仅吸尘需求：选择大吸力（5000Pa以上）纯扫地机，适合地毯较多的家庭。\\n\\n扫拖需求：选择抹布旋转加压或高频震动款，适合硬质地板（瓷砖、木地板）。\\n\\n避障技术选择：\\n\\n激光雷达（LDS）：建图快，适合户型复杂家庭。\\n\\n结构光/视觉避障：精准识别地面零散杂物（数据线、袜子），减少缠绕。')]" name='get_rag_knowledge' tool_call_id='call_a151e12aae654a08ab7cda5f'
+2026-03-08 16:42:06,867 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有7条消息
+2026-03-08 16:42:06,867 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: [Document(id='2036fa08-1e71-485d-9136-4171847a6e6a', metadata={'source': 'D:\\AgentStudy\\data\\选购指南.txt'}, page_content='核心内容：如何选择适合自己的机器人？\n\n清洁需求分级：\n\n仅吸尘需求：选择大吸力（5000Pa以上）纯扫地机，适合地毯较多的家庭。\n\n扫拖需求：选择抹布旋转加压或高频震动款，适合硬质地板（瓷砖、木地板）。\n\n避障技术选择：\n\n激光雷达（LDS）：建图快，适合户型复杂家庭。\n\n结构光/视觉避障：精准识别地面零散杂物（数据线、袜子），减少缠绕。')]
+2026-03-08 16:45:13,039 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有1条消息
+2026-03-08 16:45:13,040 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage消息内容: 请你根据我所在地区的天气，给我推荐我适合的机器人
+2026-03-08 16:45:17,227 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:45:17,229 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:45:17,230 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='上海' name='get_user_city' tool_call_id='call_1b696184a1c4467882c11210'
+2026-03-08 16:45:17,233 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有3条消息
+2026-03-08 16:45:17,233 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 上海
+2026-03-08 16:45:19,654 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:45:19,654 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '上海'}
+2026-03-08 16:45:19,655 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='上海的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_82e77bacc7934fc8ab9517f6'
+2026-03-08 16:45:19,658 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有5条消息
+2026-03-08 16:45:19,658 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage消息内容: 上海的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:45:23,682 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:45:23,683 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '根据湿度60%的环境如何选择扫地机器人或扫拖一体机'}
+2026-03-08 16:45:24,337 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_c747fb7d57ac46e1aeb11f91'
+2026-03-08 16:45:24,338 - agent - INFO - middleware.py:41 - [log before model] 模型即将执行，并带有7条消息
+2026-03-08 16:48:51,176 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 请你根据我的地区给我推荐机器人
+2026-03-08 16:48:57,633 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 16:48:57,634 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 16:48:57,635 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='北京' name='get_user_city' tool_call_id='call_b06649cd37db41ad8a4ddfe8'
+2026-03-08 16:48:57,638 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京
+2026-03-08 16:49:00,526 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 16:49:00,527 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '北京'}
+2026-03-08 16:49:00,528 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_e3e76347579b494c800ad773'
+2026-03-08 16:49:00,530 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 16:49:04,504 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:49:04,505 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '北京气候环境下扫地机器人选购建议'}
+2026-03-08 16:49:05,159 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_1ee0149c44434293af66570d'
+2026-03-08 16:49:05,160 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 16:49:07,450 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:49:07,451 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人选购指南 城市家庭 中等湿度'}
+2026-03-08 16:49:07,960 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_d17811c9656f44bead9cc3cb'
+2026-03-08 16:49:07,961 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 16:49:10,765 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 16:49:10,766 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人和扫拖一体机区别 选购建议'}
+2026-03-08 16:49:11,368 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_b334d18bcbe04ccd9e4f0d38'
+2026-03-08 16:49:11,369 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:10:32,189 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 根据我所在当地的天气情况，给我生成买机器人的建议
+2026-03-08 23:10:36,463 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 23:10:36,464 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:10:36,465 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='广州' name='get_user_city' tool_call_id='call_1e43b0b73af44b529fface4d'
+2026-03-08 23:10:36,467 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 广州
+2026-03-08 23:10:39,262 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 23:10:39,262 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '广州'}
+2026-03-08 23:10:39,263 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='广州的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_89728e5e822a4c22bba0acf5'
+2026-03-08 23:10:39,264 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 广州的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 23:10:43,521 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:10:43,521 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '高湿度地区 扫地机器人 选购建议 防潮'}
+2026-03-08 23:10:44,163 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_54ba45de0a094ead83049cea'
+2026-03-08 23:10:44,164 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:10:48,295 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:10:48,295 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '广州 潮湿气候 扫地机器人 选购指南'}
+2026-03-08 23:10:48,881 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_098df398c8f944688f7752a9'
+2026-03-08 23:10:48,882 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:10:51,982 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:10:51,982 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人 选购指南 湿度环境'}
+2026-03-08 23:10:52,497 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_d9ce77dd61104018a32b2c39'
+2026-03-08 23:10:52,499 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:11:12,158 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 好的
+2026-03-08 23:14:42,035 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 生成我的使用报告
+2026-03-08 23:14:43,963 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_id 开始执行
+2026-03-08 23:14:43,964 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:14:43,966 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_id 执行成功，结果: content='user_008' name='get_user_id' tool_call_id='call_2b539726f4ee4a03a807d0db'
+2026-03-08 23:14:43,969 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: user_008
+2026-03-08 23:14:46,521 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_month 开始执行
+2026-03-08 23:14:46,522 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:14:46,522 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_month 执行成功，结果: content='2025-10' name='get_month' tool_call_id='call_92672afc7bb44cf48b1a3ee7'
+2026-03-08 23:14:46,524 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 2025-10
+2026-03-08 23:14:49,220 - agent - INFO - middleware.py:21 - [tool monitor] 工具 fill_context_for_report 开始执行
+2026-03-08 23:14:49,221 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:14:49,222 - agent - INFO - middleware.py:26 - [tool monitor] 工具 fill_context_for_report 执行成功，结果: content='fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件' name='fill_context_for_report' tool_call_id='call_19666e0fa073413ab0be8bde'
+2026-03-08 23:14:49,224 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件
+2026-03-08 23:14:52,148 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_record 开始执行
+2026-03-08 23:14:52,151 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'user_id': 'user_008', 'month': '2025-10'}
+2026-03-08 23:14:52,153 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_record 执行成功，结果: content='' name='get_user_record' tool_call_id='call_e32f32f1ae44493b9d117904'
+2026-03-08 23:14:52,154 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 
+2026-03-08 23:14:54,383 - agent - INFO - middleware.py:21 - [tool monitor] 工具 external_tool 开始执行
+2026-03-08 23:14:54,383 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:14:54,385 - agent - INFO - middleware.py:26 - [tool monitor] 工具 external_tool 执行成功，结果: content='null' name='external_tool' tool_call_id='call_6bdfc0a027094de78c5f4c4c'
+2026-03-08 23:14:54,387 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: null
+2026-03-08 23:14:56,164 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 23:14:56,165 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:14:56,166 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='北京' name='get_user_city' tool_call_id='call_a04822d6ff86431b921cd26a'
+2026-03-08 23:14:56,168 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京
+2026-03-08 23:15:00,115 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 23:15:00,116 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '北京'}
+2026-03-08 23:15:00,117 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_03337ca7c6be4c2bbbb837f8'
+2026-03-08 23:15:00,119 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 23:15:03,260 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:15:03,261 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人日常维护和保养建议'}
+2026-03-08 23:15:03,791 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_f7845328e0a240c9ba07fe04'
+2026-03-08 23:15:03,792 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:15:06,571 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_model_answer 开始执行
+2026-03-08 23:15:06,571 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人日常维护和保养建议，包括刷头、滤网更换周期，以及不同季节的使用建议'}
+2026-03-08 23:15:11,516 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_model_answer 执行成功，结果: content='扫地机器人日常维护需定期清理主刷和边刷，避免毛发缠绕；滤网建议每1-2周清洗一次，若为可水洗滤网，晾干后方可装回，不可水洗的滤网则需根据使用频率每3-6个月更换一次。春季注意防潮，夏季高温时避免长时间暴晒存放，秋季落叶多需增加清理频次，冬季室内干燥可适当减少湿拖使用以保护电机。' name='get_model_answer' tool_call_id='call_29612299db5f44b981f632a7'
+2026-03-08 23:15:11,518 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 扫地机器人日常维护需定期清理主刷和边刷，避免毛发缠绕；滤网建议每1-2周清洗一次，若为可水洗滤网，晾干后方可装回，不可水洗的滤网则需根据使用频率每3-6个月更换一次。春季注意防潮，夏季高温时避免长时间...
+2026-03-08 23:16:16,132 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 帮我生成报告
+2026-03-08 23:16:18,199 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_id 开始执行
+2026-03-08 23:16:18,200 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:16:18,202 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_id 执行成功，结果: content='user_007' name='get_user_id' tool_call_id='call_b750422c2ff047b8902cef52'
+2026-03-08 23:16:18,209 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: user_007
+2026-03-08 23:16:19,226 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_month 开始执行
+2026-03-08 23:16:19,226 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:16:19,227 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_month 执行成功，结果: content='2025-08' name='get_month' tool_call_id='call_d15867f96ba844949fb64fc0'
+2026-03-08 23:16:19,232 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 2025-08
+2026-03-08 23:16:21,493 - agent - INFO - middleware.py:21 - [tool monitor] 工具 fill_context_for_report 开始执行
+2026-03-08 23:16:21,494 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:16:21,495 - agent - INFO - middleware.py:26 - [tool monitor] 工具 fill_context_for_report 执行成功，结果: content='fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件' name='fill_context_for_report' tool_call_id='call_79790762a1d446bba5f0d2b1'
+2026-03-08 23:16:21,529 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件
+2026-03-08 23:16:26,532 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_record 开始执行
+2026-03-08 23:16:26,533 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'user_id': 'user_007', 'month': '2025-08'}
+2026-03-08 23:16:26,534 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_record 执行成功，结果: content='' name='get_user_record' tool_call_id='call_e09dfbff51b74e3b8bea28a6'
+2026-03-08 23:16:26,536 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 
+2026-03-08 23:16:27,977 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 23:16:27,977 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:16:27,978 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='北京' name='get_user_city' tool_call_id='call_a3ab0a30217d441da375af12'
+2026-03-08 23:16:27,983 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京
+2026-03-08 23:16:31,219 - agent - INFO - middleware.py:21 - [tool monitor] 工具 external_tool 开始执行
+2026-03-08 23:16:31,220 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:16:31,220 - agent - INFO - middleware.py:26 - [tool monitor] 工具 external_tool 执行成功，结果: content='null' name='external_tool' tool_call_id='call_567c481ce275428a9b30ea0f'
+2026-03-08 23:16:31,225 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: null
+2026-03-08 23:16:33,199 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 23:16:33,199 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '北京'}
+2026-03-08 23:16:33,200 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_b894a8e97f1f4899945d0ca0'
+2026-03-08 23:16:33,228 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 北京的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 23:16:35,159 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:16:35,159 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人日常维护和保养建议'}
+2026-03-08 23:16:35,678 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_19d348ed00d24c9791bda804'
+2026-03-08 23:16:35,679 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:23:23,215 - agent - DEBUG - middleware.py:53 - [log_before_model] HumanMessage内容: 请给我生成报告
+2026-03-08 23:23:26,808 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_id 开始执行
+2026-03-08 23:23:26,808 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:23:26,809 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_id 执行成功，结果: content='user_006' name='get_user_id' tool_call_id='call_342e0f344d75476ba17fb30b'
+2026-03-08 23:23:26,810 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: user_006
+2026-03-08 23:23:28,678 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_month 开始执行
+2026-03-08 23:23:28,679 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:23:28,680 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_month 执行成功，结果: content='2026-02' name='get_month' tool_call_id='call_a3f1584e4d1c4ac08f052be2'
+2026-03-08 23:23:28,681 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 2026-02
+2026-03-08 23:23:30,838 - agent - INFO - middleware.py:21 - [tool monitor] 工具 fill_context_for_report 开始执行
+2026-03-08 23:23:30,838 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:23:30,839 - agent - INFO - middleware.py:26 - [tool monitor] 工具 fill_context_for_report 执行成功，结果: content='fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件' name='fill_context_for_report' tool_call_id='call_16da4fa51816401a8361babf'
+2026-03-08 23:23:30,840 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: fill_context_for_report工具被调用了，触发了为报告生成的场景注入上下文信息的中间件
+2026-03-08 23:23:32,250 - agent - INFO - middleware.py:21 - [tool monitor] 工具 external_tool 开始执行
+2026-03-08 23:23:32,250 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:23:32,252 - agent - INFO - middleware.py:26 - [tool monitor] 工具 external_tool 执行成功，结果: content='null' name='external_tool' tool_call_id='call_710328bfe77940649422036d'
+2026-03-08 23:23:32,253 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: null
+2026-03-08 23:23:36,967 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_record 开始执行
+2026-03-08 23:23:36,967 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'user_id': 'user_006', 'month': '2026-02'}
+2026-03-08 23:23:36,968 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_record 执行成功，结果: content='' name='get_user_record' tool_call_id='call_a8b9054fbf1e41a5916da15d'
+2026-03-08 23:23:36,969 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 
+2026-03-08 23:23:38,375 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_user_city 开始执行
+2026-03-08 23:23:38,375 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {}
+2026-03-08 23:23:38,376 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_user_city 执行成功，结果: content='杭州' name='get_user_city' tool_call_id='call_3655137da49f43e1b43e8bd5'
+2026-03-08 23:23:38,377 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 杭州
+2026-03-08 23:23:40,428 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_city_weather 开始执行
+2026-03-08 23:23:40,428 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'city': '杭州'}
+2026-03-08 23:23:40,429 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_city_weather 执行成功，结果: content='杭州的天气是晴天，温度25度，湿度60%，风速10公里每小时。' name='get_city_weather' tool_call_id='call_8fd1951b000f452eadbf74a4'
+2026-03-08 23:23:40,430 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 杭州的天气是晴天，温度25度，湿度60%，风速10公里每小时。
+2026-03-08 23:23:43,265 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_rag_knowledge 开始执行
+2026-03-08 23:23:43,266 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人日常维护和保养建议'}
+2026-03-08 23:23:43,911 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_rag_knowledge 执行成功，结果: content=[] name='get_rag_knowledge' tool_call_id='call_9b41cdfb664348718e3c6ae9'
+2026-03-08 23:23:43,912 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: []
+2026-03-08 23:23:46,204 - agent - INFO - middleware.py:21 - [tool monitor] 工具 get_model_answer 开始执行
+2026-03-08 23:23:46,204 - agent - INFO - middleware.py:22 - [tool monitor] 输入参数: {'query': '扫地机器人日常维护和保养建议，特别是在杭州2月天气条件下'}
+2026-03-08 23:23:48,508 - agent - INFO - middleware.py:26 - [tool monitor] 工具 get_model_answer 执行成功，结果: content='参考资料为空，无法提供基于资料的回答。' name='get_model_answer' tool_call_id='call_57eeefa30b2f4e3ca53b7d7e'
+2026-03-08 23:23:48,510 - agent - DEBUG - middleware.py:53 - [log_before_model] ToolMessage内容: 参考资料为空，无法提供基于资料的回答。

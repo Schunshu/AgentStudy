@@ -1,0 +1,31 @@
+2026-03-03 10:40:00,277 - agent - DEBUG - logger_handler.py:42 - 这是一个调试日志
+2026-03-03 10:40:00,277 - agent - INFO - logger_handler.py:43 - 这是一个信息日志
+2026-03-03 10:40:00,277 - agent - WARNING - logger_handler.py:44 - 这是一个警告日志
+2026-03-03 10:40:00,278 - agent - ERROR - logger_handler.py:45 - 这是一个错误日志
+2026-03-03 10:40:00,278 - agent - CRITICAL - logger_handler.py:46 - 这是一个严重错误日志
+2026-03-03 17:14:33,972 - agent - INFO - vectorStore.py:87 - 成功加载文件并添加到向量数据库: D:\AgentStudy\data\故障排除.txt
+2026-03-03 17:14:36,941 - agent - INFO - vectorStore.py:87 - 成功加载文件并添加到向量数据库: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 17:14:37,401 - agent - INFO - vectorStore.py:87 - 成功加载文件并添加到向量数据库: D:\AgentStudy\data\维修保养.txt
+2026-03-03 17:14:37,930 - agent - INFO - vectorStore.py:87 - 成功加载文件并添加到向量数据库: D:\AgentStudy\data\选购指南.txt
+2026-03-03 17:15:39,454 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-03 17:15:39,455 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 17:15:39,455 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-03 17:15:39,456 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-03 17:16:18,635 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-03 17:16:18,635 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 17:16:18,636 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-03 17:16:18,636 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-03 17:17:06,571 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-03 17:17:06,571 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 17:17:06,572 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-03 17:17:06,572 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-03 21:40:13,944 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-03 21:40:13,945 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 21:40:16,852 - agent - INFO - vectorStore.py:87 - 成功加载文件并添加到向量数据库: D:\AgentStudy\data\机器人问答五十问.pdf
+2026-03-03 21:40:16,852 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-03 21:40:16,853 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
+2026-03-03 21:40:58,577 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\故障排除.txt
+2026-03-03 21:40:58,578 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答一百问.txt
+2026-03-03 21:40:58,578 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\机器人问答五十问.pdf
+2026-03-03 21:40:58,579 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\维修保养.txt
+2026-03-03 21:40:58,580 - agent - INFO - vectorStore.py:69 - 文件已存在于向量数据库中，跳过: D:\AgentStudy\data\选购指南.txt
